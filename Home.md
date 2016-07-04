@@ -11,3 +11,7 @@
 * JMF 강의 http://blog2.kimkoon.net/2009/06/%EC%9E%90%EB%B0%94-%EA%B4%80%EB%A0%A8-%EA%B0%95%EC%A2%8C-jmf-%EA%B0%95%EC%A2%8C.html
 
 * JMF 서버 http://www.csee.umbc.edu/~pmundur/courses/CMSC691C/lab5-kurose-ross.html
+
+## 참조용 코드
+
+* Recording multiplexed Audio/Video to a file using JMF : http://stackoverflow.com/questions/5062588/recording-multiplexed-audio-video-to-a-file-using-jmf
