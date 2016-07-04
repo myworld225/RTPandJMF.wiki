@@ -12,6 +12,8 @@
 
 * JMF 서버 http://www.csee.umbc.edu/~pmundur/courses/CMSC691C/lab5-kurose-ross.html
 
+* Streaming Video with RTSP and RTP http://www.csee.umbc.edu/~pmundur/courses/CMSC691C/lab5-kurose-ross.html
+
 ## 참조용 코드
 
 * Recording multiplexed Audio/Video to a file using JMF : http://stackoverflow.com/questions/5062588/recording-multiplexed-audio-video-to-a-file-using-jmf
