@@ -8,7 +8,7 @@
 
 * JMF 기타 소스들 http://day0429.tistory.com/entry/%EC%9E%90%EB%A3%8C%EC%A1%B0%EC%82%AC-RTP%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EC%86%8C%EC%8A%A4%EB%93%A4-%EA%B3%84%ED%9A%8D-%EB%B3%80%EA%B2%BD
 
-* JMF 강의 http://blog2.kimkoon.net/2009/06/%EC%9E%90%EB%B0%94-%EA%B4%80%EB%A0%A8-%EA%B0%95%EC%A2%8C-jmf-%EA%B0%95%EC%A2%8C.html
+* JMF 강의(목차만 볼 수 있음) http://blog2.kimkoon.net/2009/06/%EC%9E%90%EB%B0%94-%EA%B4%80%EB%A0%A8-%EA%B0%95%EC%A2%8C-jmf-%EA%B0%95%EC%A2%8C.html
 
 * JMF 서버 http://www.csee.umbc.edu/~pmundur/courses/CMSC691C/lab5-kurose-ross.html
 
