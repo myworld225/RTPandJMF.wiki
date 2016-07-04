@@ -1,5 +1,8 @@
 ### Welcome to the RTPandJMF wiki!
 
+***
+
+## 참고 자료
 
 * JMF 설치 및 세팅하기 http://day0429.tistory.com/entry/JMF-설치-및-세팅하기
 
