@@ -19,3 +19,5 @@
 * Recording multiplexed Audio/Video to a file using JMF : http://stackoverflow.com/questions/5062588/recording-multiplexed-audio-video-to-a-file-using-jmf
 
 * How to send rtcp bye message using Java Media Framework (JMF)? http://stackoverflow.com/questions/14999961/how-to-send-rtcp-bye-message-using-java-media-framework-jmf
+
+* Transmitting Audio and Video over RTP http://www.oracle.com/technetwork/java/javase/tech/avtransmit-177024.html
