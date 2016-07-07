@@ -20,7 +20,7 @@
 
 ## 참고 자료 2
 
-* 좀더 쓸만한 사이트 http://blog.nekrs.com/122
+* **_좀더 쓸만한 사이트_**  http://blog.nekrs.com/122
 
 ## 참조용 코드
 
@@ -28,4 +28,4 @@
 
 * How to send rtcp bye message using Java Media Framework (JMF)? http://stackoverflow.com/questions/14999961/how-to-send-rtcp-bye-message-using-java-media-framework-jmf
 
-* Solutions http://www.cs.odu.edu/~cs778/jmfexamples/
+* **_Solutions_**  http://www.cs.odu.edu/~cs778/jmfexamples/
