@@ -4,6 +4,8 @@
 
 ## 참고 자료
 
+* Downloads http://www.oracle.com/technetwork/java/javase/download-142937.html
+
 * JMF 설치 및 세팅하기 http://day0429.tistory.com/entry/JMF-설치-및-세팅하기
 
 * JMF 기타 소스들 http://day0429.tistory.com/entry/%EC%9E%90%EB%A3%8C%EC%A1%B0%EC%82%AC-RTP%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EC%86%8C%EC%8A%A4%EB%93%A4-%EA%B3%84%ED%9A%8D-%EB%B3%80%EA%B2%BD
