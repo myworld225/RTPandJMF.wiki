@@ -1,6 +1,7 @@
 **JMF Wiki**
 
 * [Home](https://github.com/myworld225/RTPandJMF/wiki)
+* [Installation](http://github.com/myworld225/RTPandJMF/wiki/Installation)
 * [AVReceive](https://github.com/myworld225/RTPandJMF/wiki/AVRecieve)
 
 **ToDoList**
