@@ -12,7 +12,5 @@
 
 ***
 
-
-* [Embedding Swing Content in JavaFx Application](http://docs.oracle.com/javafx/8/embed_swing/jfxpub-embed_swing.htm)
 * [Managing Multiple Screen in JavaFX](https://www.youtube.com/watch?v=5GsdaZWDcdY)
 * [JavaFX Manual](http://docs.oracle.com/javase/8/javase-clienttechnologies.htm)
